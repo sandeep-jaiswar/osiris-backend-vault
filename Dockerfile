@@ -1,5 +1,5 @@
 # Use a minimal base image to package the compiled binary.
-FROM golang:1.20 AS builder
+FROM golang:1.26 AS builder
 
 # Copy local code to the container image.
 WORKDIR /app
